@@ -41,3 +41,7 @@ python air_dw.py
 ## Author
 
 Built by [Krishi](https://github.com/Krishi-dev02) — cybersecurity student interested in AI and computer vision.
+
+## Educational use
+
+A learning project for hand tracking with MediaPipe and OpenCV — a fun way to explore computer vision basics.
